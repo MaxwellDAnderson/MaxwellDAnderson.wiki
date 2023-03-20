@@ -1,0 +1,8 @@
+= Declaring the Number of Occurrences of Child Elements
+
+|=Declaration|=Occurrence|=Example|
+|[none]|Only 1|(child-name)|
+|+|1 or more|(child-name+)|
+|*|0 or more|(child-name*)|
+|?|0 or 1|(child-name?)|
+|~||Either/Or|(child-name1, (child-name2~|child-name3))

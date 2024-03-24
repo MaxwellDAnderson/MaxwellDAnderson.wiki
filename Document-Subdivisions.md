@@ -2,7 +2,7 @@
   <thead>
     <tr>
       <th>Subdivision</th>
-      <th>Abbreviation&#x2BC8;</th>
+      <th>Abbreviation</th>
     </tr>
   </thead>
   <tbody>
